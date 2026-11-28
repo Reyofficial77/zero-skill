@@ -1,9 +1,0 @@
-[submodule "zero-code"]
-	path = zero-code
-	url = https://github.com/Reyofficial77/zero-code.git
-[submodule "zero-design"]
-	path = zero-design
-	url = https://github.com/Reyofficial77/zero-design.git
-[submodule "zero-prd"]
-	path = zero-prd
-	url = https://github.com/Reyofficial77/zero-prd.git
