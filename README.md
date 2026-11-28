@@ -1,6 +1,6 @@
 # Zero Skill
 
-<img src="https://raw.githubusercontent.com/Reyofficial77/zero-design/main/zero/zero.png" alt="Zero Skill" />
+<img src="zero/zero.png"></img>
 
 **Zero Skill** adalah kumpulan skill terstruktur dan hemat token untuk AI coding agent (seperti Antigravity, Claude Code, Cursor, dan agent lain yang mendukung format `SKILL.md`) guna membangun website secara menyeluruh—mulai dari perencanaan produk, sistem desain, hingga implementasi kode.
 
