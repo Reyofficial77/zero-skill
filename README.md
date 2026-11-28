@@ -1,16 +1,16 @@
 # Zero Skill
 
-<img src="zero-design/zero/zero.png"></img>
+<img src="https://raw.githubusercontent.com/Reyofficial77/zero-design/main/zero/zero.png" alt="Zero Skill" />
 
 **Zero Skill** adalah kumpulan skill terstruktur dan hemat token untuk AI coding agent (seperti Antigravity, Claude Code, Cursor, dan agent lain yang mendukung format `SKILL.md`) guna membangun website secara menyeluruh—mulai dari perencanaan produk, sistem desain, hingga implementasi kode.
 
 ## Daftar Skill
 
-| Skill | Deskripsi | Output Utama |
-| --- | --- | --- |
-| [**`zero-prd`**](zero-prd/) | Menyusun kebutuhan produk website, prioritas fitur (`P0`–`P2`), *acceptance criteria*, dan dokumentasi pendukung. | `PRD.md`, `README.md`, `ROADMAP.md` |
-| [**`zero-design`**](zero-design/) | Merancang sistem desain UI/UX anti-generik (via **Figma MCP** atau generate langsung) lengkap dengan 84 template referensi. | `DESIGN.md` |
-| [**`zero-code`**](zero-code/) | Membangun website secara langsung berdasarkan `PRD.md` dan `DESIGN.md` dengan arsitektur modular dan verifikasi satu tahap. | Kode website siap jalan |
+| Skill | Repositori | Deskripsi | Output Utama |
+| --- | --- | --- | --- |
+| **`zero-prd`** | [Reyofficial77/zero-prd](https://github.com/Reyofficial77/zero-prd) | Menyusun kebutuhan produk website, prioritas fitur (`P0`–`P2`), *acceptance criteria*, dan dokumentasi pendukung. | `PRD.md`, `README.md`, `ROADMAP.md` |
+| **`zero-design`** | [Reyofficial77/zero-design](https://github.com/Reyofficial77/zero-design) | Merancang sistem desain UI/UX anti-generik (via **Figma MCP** atau generate langsung) lengkap dengan 84 template referensi. | `DESIGN.md` |
+| **`zero-code`** | [Reyofficial77/zero-code](https://github.com/Reyofficial77/zero-code) | Membangun website secara langsung berdasarkan `PRD.md` dan `DESIGN.md` dengan arsitektur modular dan verifikasi satu tahap. | Kode website siap jalan |
 
 ## Alur Kerja End-to-End
 
@@ -24,36 +24,14 @@
 3. zero-code   ──▶  Mengimplementasikan website sesuai PRD.md & DESIGN.md
 ```
 
-## Struktur Direktori
-
-```text
-zero-skill/
-├── README.md          # Dokumentasi utama koleksi skill
-├── LICENSE            # Lisensi MIT
-├── zero-prd/          # Skill penyusunan PRD & dokumentasi proyek
-│   ├── SKILL.md
-│   ├── README.md
-│   ├── CONTRIBUTING.md
-│   ├── LICENSE
-│   └── zero/
-├── zero-design/       # Skill perancangan sistem desain UI/UX (+ 84 template)
-│   ├── SKILL.md
-│   ├── README.md
-│   ├── CONTRIBUTING.md
-│   ├── LICENSE
-│   ├── template/
-│   └── zero/
-└── zero-code/         # Skill implementasi website dari PRD.md & DESIGN.md
-    ├── SKILL.md
-    ├── README.md
-    ├── CONTRIBUTING.md
-    ├── LICENSE
-    └── zero/
-```
-
 ## Cara Penggunaan
 
-1. Pasang atau arahkan AI coding agent Anda ke direktori `zero-skill/` (atau pilih subfolder skill yang dibutuhkan).
+1. Clone skill yang Anda butuhkan ke folder skill AI coding agent Anda:
+   ```bash
+   git clone https://github.com/Reyofficial77/zero-prd.git
+   git clone https://github.com/Reyofficial77/zero-design.git
+   git clone https://github.com/Reyofficial77/zero-code.git
+   ```
 2. Mulai dengan **`zero-prd`** untuk menyusun `PRD.md` hingga disetujui.
 3. Lanjutkan dengan **`zero-design`** untuk menghasilkan `DESIGN.md` yang selaras dengan `PRD.md`.
 4. Jalankan **`zero-code`** untuk membangun website langsung dari `PRD.md` dan `DESIGN.md`.
@@ -66,7 +44,7 @@ zero-skill/
 
 ## Kontribusi
 
-Kontribusi terbuka untuk seluruh skill di repositori ini. Silakan baca panduan kontribusi di masing-masing folder skill (`CONTRIBUTING.md`) sebelum mengirim Pull Request.
+Kontribusi terbuka untuk seluruh skill dalam ekosistem **Zero Skill**. Silakan baca `CONTRIBUTING.md` di masing-masing repositori skill sebelum mengirim Pull Request.
 
 ## Lisensi
 
