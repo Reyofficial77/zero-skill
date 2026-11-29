@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zero Skill: Skill Terstruktur &amp; Hemat Token untuk AI Coding Agent</title>
+  <meta name="description" content="Zero Skill adalah kumpulan skill terstruktur dan hemat token (zero-prd, zero-design, zero-code) untuk AI coding agent berformat SKILL.md guna membangun website end-to-end.">
+  <meta property="og:title" content="Zero Skill: Skill Terstruktur &amp; Hemat Token untuk AI Coding Agent">
+  <meta property="og:description" content="Bangun website dari PRD, sistem desain anti-generik, hingga kode siap jalan dengan zero-prd, zero-design, dan zero-code.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reyofficial77.github.io/zero-skill/">
+  <meta name="theme-color" content="#0B0E13">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <!-- Header & Navigasi Responsif (F-01) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Zero Skill Beranda">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="24" height="24" aria-hidden="true">
+        <span>Zero Skill</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link" aria-current="location">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#fitur" class="nav-link">Fitur</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/Reyofficial77/zero-skill"
+          class="btn btn-secondary btn-nav header-github-desktop"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Navigasi mobile" hidden>
+      <ul class="nav-mobile-list">
+        <li><a href="#beranda" class="nav-link" aria-current="location">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#fitur" class="nav-link">Fitur</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+      <a
+        href="https://github.com/Reyofficial77/zero-skill"
+        class="btn btn-primary btn-full"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Buka Repositori GitHub
+      </a>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <!-- Section Beranda / Hero (F-02) -->
+    <section id="beranda" class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">
+          Bangun website terstruktur dengan AI coding agent.
+        </h1>
+        <p class="hero-lead">
+          Zero Skill adalah kumpulan skill hemat token berformat <code>SKILL.md</code> untuk menyusun spesifikasi PRD, merancang sistem desain anti-generik, hingga membangun kode website siap produksi.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#fitur" class="btn btn-primary">Lihat 3 Skill &amp; Instalasi</a>
+          <a
+            href="https://github.com/Reyofficial77/zero-skill"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buka Repositori GitHub
+          </a>
+        </div>
+
+        <div class="hero-command">
+          <code><span class="cmd-prompt">$</span> git clone https://github.com/Reyofficial77/zero-skill.git</code>
+          <button
+            type="button"
+            class="copy-btn"
+            data-copy="git clone https://github.com/Reyofficial77/zero-skill.git"
+            aria-label="Salin perintah git clone Zero Skill"
+          >
+            Salin
+          </button>
+        </div>
+
+        <p class="hero-meta">Open source (MIT) &middot; Kompatibel dengan Antigravity, Claude Code, Cursor, dan agen berformat SKILL.md</p>
+      </div>
+    </section>
+
+    <!-- Section Tentang & Alur Kerja (F-03) - Komposisi Split 2 Kolom -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-intro reveal">
+            <p class="eyebrow">01 / Tentang Zero Skill</p>
+            <h2 class="section-title">Satu alur kerja presisi dari ide hingga kode siap jalan.</h2>
+            <p class="section-desc">
+              Tanpa instruksi berulang dan tanpa hasil generik. Zero Skill membagi pembangunan website menjadi tiga tahap terukur agar AI coding agent bekerja fokus, konsisten, dan efisien.
+            </p>
+
+            <dl class="principles-list">
+              <div class="principle-item">
+                <dt class="principle-term">
+                  <span class="principle-index mono">01</span>
+                  <span>Hemat Token</span>
+                </dt>
+                <dd class="principle-desc">
+                  Pertanyaan digabung dalam satu giliran (<em>single-turn</em>), dokumen ditulis padat dengan tabel dan poin, tanpa pembacaan ulang berkas yang belum berubah.
+                </dd>
+              </div>
+
+              <div class="principle-item">
+                <dt class="principle-term">
+                  <span class="principle-index mono">02</span>
+                  <span>Anti-Generik</span>
+                </dt>
+                <dd class="principle-desc">
+                  Menghindari spesifikasi PRD yang samar, palet warna neon klise, maupun kode prototipe penuh teks placeholder tanpa arah desain yang jelas.
+                </dd>
+              </div>
+
+              <div class="principle-item">
+                <dt class="principle-term">
+                  <span class="principle-index mono">03</span>
+                  <span>Siap Produksi</span>
+                </dt>
+                <dd class="principle-desc">
+                  Setiap tahap memiliki standar kualitas, <em>acceptance criteria</em>, dan verifikasi satu tahap sebelum beralih ke langkah berikutnya.
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="workflow-panel reveal">
+            <div class="workflow-panel-header">
+              <h3 class="workflow-panel-title">Alur Kerja End-to-End</h3>
+              <span class="workflow-tag mono">PRD.md &rarr; DESIGN.md &rarr; Kode</span>
+            </div>
+
+            <ol class="workflow-steps">
+              <li class="workflow-step">
+                <div class="step-meta">
+                  <span class="step-number mono">01</span>
+                  <span class="step-output mono">PRD.md, README.md, ROADMAP.md</span>
+                </div>
+                <h4 class="step-name mono">zero-prd</h4>
+                <p class="step-desc">Menyusun ruang lingkup MVP, prioritas fitur (P0 sampai P2), sitemap, dan <em>acceptance criteria</em> yang dapat diuji.</p>
+              </li>
+
+              <li class="workflow-step">
+                <div class="step-meta">
+                  <span class="step-number mono">02</span>
+                  <span class="step-output mono">DESIGN.md</span>
+                </div>
+                <h4 class="step-name mono">zero-design</h4>
+                <p class="step-desc">Menentukan token warna 60-30-10, skala tipografi, spacing, breakpoint, dan status interaksi komponen.</p>
+              </li>
+
+              <li class="workflow-step">
+                <div class="step-meta">
+                  <span class="step-number mono">03</span>
+                  <span class="step-output mono">Kode Website Siap Jalan</span>
+                </div>
+                <h4 class="step-name mono">zero-code</h4>
+                <p class="step-desc">Mengimplementasikan website secara modular sesuai <code>PRD.md</code> dan <code>DESIGN.md</code> dengan verifikasi akhir.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Fitur 3 Skill & Instalasi (F-04, F-05, F-08) - Matriks Hairline -->
+    <section id="fitur" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">02 / Fitur &amp; Daftar Skill</p>
+          <h2 class="section-title">Tiga skill modular yang saling melengkapi.</h2>
+          <p class="section-desc">
+            Gunakan seluruh ekosistem secara berurutan atau pasang skill tertentu sesuai kebutuhan proyek website Anda.
+          </p>
+        </div>
+
+        <div class="skills-matrix reveal">
+          <article class="skill-cell">
+            <div class="skill-cell-head">
+              <h3 class="skill-name mono">zero-prd</h3>
+              <span class="skill-stage mono">Tahap 01</span>
+            </div>
+            <p class="skill-summary">
+              Merumuskan spesifikasi produk website secara padat, bebas ambiguitas, dan siap dijadikan acuan desain maupun kode.
+            </p>
+            <ul class="skill-points">
+              <li>Pertanyaan pra-PRD dalam satu giliran</li>
+              <li>Prioritas fitur terukur (<code>P0</code>, <code>P1</code>, <code>P2</code>)</li>
+              <li>Batasan <em>In-Scope</em> vs <em>Out-of-Scope</em></li>
+              <li>Opsional <code>README.md</code> &amp; <code>ROADMAP.md</code></li>
+            </ul>
+            <div class="skill-cell-footer">
+              <span class="skill-output-label mono">Output: PRD.md</span>
+              <a
+                href="https://github.com/Reyofficial77/zero-prd"
+                class="skill-repo-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Repositori GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="skill-cell">
+            <div class="skill-cell-head">
+              <h3 class="skill-name mono">zero-design</h3>
+              <span class="skill-stage mono">Tahap 02</span>
+            </div>
+            <p class="skill-summary">
+              Merancang sistem desain UI/UX anti-generik melalui generate langsung atau integrasi Figma MCP.
+            </p>
+            <ul class="skill-points">
+              <li>84 template referensi desain siap pakai</li>
+              <li>Token warna hex/HSL &amp; kontras WCAG AA</li>
+              <li>Skala tipografi, spacing, radius, dan elevasi</li>
+              <li>Status komponen lengkap (hover, focus, disabled)</li>
+            </ul>
+            <div class="skill-cell-footer">
+              <span class="skill-output-label mono">Output: DESIGN.md</span>
+              <a
+                href="https://github.com/Reyofficial77/zero-design"
+                class="skill-repo-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Repositori GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="skill-cell">
+            <div class="skill-cell-head">
+              <h3 class="skill-name mono">zero-code</h3>
+              <span class="skill-stage mono">Tahap 03</span>
+            </div>
+            <p class="skill-summary">
+              Membangun website secara langsung berdasarkan <code>PRD.md</code> dan <code>DESIGN.md</code> dengan arsitektur rapi dan siap dijalankan.
+            </p>
+            <ul class="skill-points">
+              <li>Patuh penuh pada token desain &amp; ruang lingkup</li>
+              <li>Struktur kode modular dan aksesibel</li>
+              <li>Konten realistis sesuai spesifikasi PRD</li>
+              <li>Sinkronisasi progres checklist <code>ROADMAP.md</code></li>
+            </ul>
+            <div class="skill-cell-footer">
+              <span class="skill-output-label mono">Output: Kode Siap Jalan</span>
+              <a
+                href="https://github.com/Reyofficial77/zero-code"
+                class="skill-repo-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Repositori GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Blok Instalasi & Salin Perintah (F-05 & F-08) -->
+        <div class="install-box reveal" aria-label="Perintah instalasi Zero Skill">
+          <div class="install-bar">
+            <div class="install-tabs" role="tablist" aria-label="Pilih skill yang ingin dipasang">
+              <button type="button" class="tab-btn" role="tab" aria-selected="true" data-skill="all">Semua Skill</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-skill="zero-prd">zero-prd</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-skill="zero-design">zero-design</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-skill="zero-code">zero-code</button>
+            </div>
+            <button
+              type="button"
+              class="copy-btn"
+              id="install-copy-btn"
+              aria-live="polite"
+            >
+              Salin Perintah
+            </button>
+          </div>
+          <pre class="install-code"><code id="install-code-content">git clone https://github.com/Reyofficial77/zero-prd.git
+git clone https://github.com/Reyofficial77/zero-design.git
+git clone https://github.com/Reyofficial77/zero-code.git</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Kontak (F-06) -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="eyebrow">03 / Kontak &amp; Kontribusi</p>
+            <h2 class="section-title">Punya pertanyaan atau ingin berkontribusi?</h2>
+            <p class="section-desc">
+              Zero Skill bersifat sumber terbuka di bawah lisensi MIT. Laporkan kendala, ajukan ide skill baru melalui GitHub Issues, atau siapkan pesan kontribusi melalui formulir di samping.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <a
+                  href="https://github.com/Reyofficial77/zero-skill"
+                  class="contact-link-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div>
+                    <span class="contact-link-title">Repositori Utama Zero Skill</span>
+                    <span class="contact-link-sub mono">github.com/Reyofficial77/zero-skill</span>
+                  </div>
+                  <span class="contact-link-action">Buka</span>
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://github.com/Reyofficial77/zero-skill/issues"
+                  class="contact-link-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div>
+                    <span class="contact-link-title">GitHub Issues &amp; Diskusi</span>
+                    <span class="contact-link-sub mono">Laporkan bug atau ajukan peningkatan skill</span>
+                  </div>
+                  <span class="contact-link-action">Buka</span>
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://github.com/Reyofficial77/zero-skill/blob/main/LICENSE"
+                  class="contact-link-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div>
+                    <span class="contact-link-title">Lisensi MIT</span>
+                    <span class="contact-link-sub mono">Bebas digunakan &amp; dimodifikasi secara terbuka</span>
+                  </div>
+                  <span class="contact-link-action">Buka</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-panel reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Nama</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Nama Anda atau username GitHub"
+                  autocomplete="name"
+                  aria-describedby="error-name"
+                  required
+                >
+                <p id="error-name" class="form-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="email@example.com"
+                  autocomplete="email"
+                  aria-describedby="error-email"
+                  required
+                >
+                <p id="error-email" class="form-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Pesan</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-control"
+                  placeholder="Tulis pertanyaan, masukan, atau ide kontribusi untuk Zero Skill..."
+                  aria-describedby="error-message"
+                  required
+                ></textarea>
+                <p id="error-message" class="form-error" role="alert"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Siapkan Pesan di GitHub Issues
+              </button>
+
+              <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+              <p class="form-note">
+                Formulir statis: pesan yang valid akan menyiapkan draf issue baru di repositori GitHub Zero Skill.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Zero Skill &middot; Dirilis di bawah Lisensi MIT.</p>
+      <ul class="footer-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#fitur">Fitur</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        <li>
+          <a href="https://github.com/Reyofficial77/zero-skill" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
